@@ -1,0 +1,28 @@
+# Line endings: LF in the repo and on disk on every machine, whatever the
+# local core.autocrlf says, so agent tools (which write LF) and exact-match
+# edits work on Windows too. PowerShell handles LF, so .ps1 stays LF.
+* text=auto eol=lf
+
+# cmd.exe batch files need CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files: never convert line endings or diff as text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.zip binary
+*.gz binary
+*.tgz binary
+*.7z binary
+*.exe binary
+*.dll binary
+*.msi binary
